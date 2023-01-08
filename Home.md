@@ -24,5 +24,5 @@
 > Unlike other modules in the mod, dont synchronize this to the main module<br/>
 > <br/>
 ![](https://i.gyazo.com/d88234080f6986bb6b8d1423828208e8.png)<br/>
-# Example setup
+# Example setup of the modules
 ![](https://i.gyazo.com/6c35eb4399b53de17056dafe96f480f9.png)
