@@ -12,13 +12,13 @@
 - **Add Loadout** (NL_ModuleLoadout)
 > Add ability to change player loadout<br/>
 > Must be synchronized to the main module<br/>
-![](https://i.gyazo.com/16b2347e2b450eaa973c24cef41c0038.png)
 > <br/>
+![](https://i.gyazo.com/16b2347e2b450eaa973c24cef41c0038.png)
 - **Add Supplie** (NL_ModuleSupplie)
 > Add ability to spawn additional supplie box's<br/>
 > Must be synchronized to the main module<br/>
-![](https://i.gyazo.com/82806d4d1bd7d8da28f2c0ee716acb7a.png)
 > <br/>
+![](https://i.gyazo.com/82806d4d1bd7d8da28f2c0ee716acb7a.png)
 - **Add Rearm** (NL_ModuleRearm)
 > Add ability to rearm any vehicle<br/>
 > Unlike other modules in the mod, dont synchronize this to the main module<br/>
