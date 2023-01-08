@@ -1,8 +1,8 @@
 # Admin
 To add / modify vehicle amount for side:
 - Select right variable for side `NURMI_NL_VehiclesEast, NURMI_NL_VehiclesWest, NURMI_NL_VehiclesIndependent, NURMI_NL_VehiclesCivilian`
-- Get vehicles name with `keys NURMI_NL_VehiclesWest`
-- Modify vehicle amount with `NURMI_NL_VehiclesWest set ["vehicleName", _amount]`
+- Get array containing vehicle names `keys NURMI_NL_VehiclesWest`
+- Modify vehicle amount `NURMI_NL_VehiclesWest set ["vehicleName", _amount]`
 
 ***
 
