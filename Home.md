@@ -20,7 +20,7 @@
 > <br/>
 ![](https://i.gyazo.com/82806d4d1bd7d8da28f2c0ee716acb7a.png)
 - **Add Rearm** (NL_ModuleRearm)
-> Add ability to rearm any vehicle<br/>
+> Add ability to rearm vehicles for side<br/>
 > Unlike other modules in the mod, dont synchronize this to the main module<br/>
 > <br/>
 ![](https://i.gyazo.com/d88234080f6986bb6b8d1423828208e8.png)
