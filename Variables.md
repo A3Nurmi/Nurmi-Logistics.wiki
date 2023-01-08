@@ -2,26 +2,26 @@
 
 | Variable Name | Description | Default |
 | --- | --- | --- |
-| NURMI_NL_DeleteWhenEmpty | Placeholder | `false` |
-| NURMI_NL_UseGlobalAmount | Placeholder | `true` |
-| NURMI_NL_SearchTime | Placeholder | `10` |
-| NURMI_NL_SearchRadius | Placeholder | `50` |
-| NURMI_NL_RearmTime | Placeholder | `10` |
-| NURMI_NL_RearmRadius | Placeholder | `40` |
+| NURMI_NL_DeleteWhenEmpty | Should the action be hidden from interaction menu, when all vehicles have been spawned | `false` |
+| NURMI_NL_UseGlobalAmount | Will the amount of vehicles be same for all objects in side, or are they specific for object | `true` |
+| NURMI_NL_SearchTime | How frequently should the function search for nearby vehicles around the object(s) | `10` |
+| NURMI_NL_SearchRadius | What's the maximum distance where vehicle can be from the object | `50` |
+| NURMI_NL_RearmTime | Time that rearming takes | `10` |
+| NURMI_NL_RearmRadius | What's the maximum distance where vehicle can be from the object | `40` |
 
 # Server Variables
 
 | Variable Name | Description | Default |
 | --- | --- | --- |
-| NURMI_NL_ActionObjects | Placeholder | `[[WEST,[]], [EAST,[]], [INDEPENDENT,[]], [CIVILIAN,[]]]` |
-| NURMI_NL_RearmObjects | Placeholder | `[[WEST,[]], [EAST,[]], [INDEPENDENT,[]], [CIVILIAN,[]]]` |
+| NURMI_NL_ActionObjects | Hashmap containing all object(s) that have spawn action added to them | `[[WEST,[]], [EAST,[]], [INDEPENDENT,[]], [CIVILIAN,[]]]` |
+| NURMI_NL_RearmObjects | Hashmap containing all object(s) were vehicles can rearm | `[[WEST,[]], [EAST,[]], [INDEPENDENT,[]], [CIVILIAN,[]]]` |
 
 # Public Variables
 
 | Variable Name | Description | Default |
 | --- | --- | --- |
-| NURMI_NL_VehicleList | Placeholder | `[]` |
-| NURMI_NL_VehiclesEast | Placeholder | `[]` |
-| NURMI_NL_VehiclesWest | Placeholder | `[]` |
-| NURMI_NL_VehiclesIndependent | Placeholder | `[]` |
-| NURMI_NL_VehiclesCivilian | Placeholder | `[]` |
+| NURMI_NL_VehicleList | Hashmap containing all vehicle types and their magazines, detected in the mission | `[]` |
+| NURMI_NL_VehiclesEast | Hashmap containing all spawnable vehicle and their amount for East | `[]` |
+| NURMI_NL_VehiclesWest | Hashmap containing all spawnable vehicle and their amount for West | `[]` |
+| NURMI_NL_VehiclesIndependent | Hashmap containing all spawnable vehicle and their amount for Independent | `[]` |
+| NURMI_NL_VehiclesCivilian | Hashmap containing all spawnable vehicle and their amount for Civilian | `[]` |
