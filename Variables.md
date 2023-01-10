@@ -20,7 +20,7 @@
 
 | Variable Name | Description | Default |
 | --- | --- | --- |
-| NURMI_NL_VehicleList | Hashmap containing all vehicle types and their magazines, detected in the mission | `[]` |
+| NURMI_NL_VehicleMagazines | Hashmap containing all vehicle types and their magazines, detected in the mission | `[]` |
 | NURMI_NL_VehiclesEast | Hashmap containing all spawnable vehicle and their amount for East | `[]` |
 | NURMI_NL_VehiclesWest | Hashmap containing all spawnable vehicle and their amount for West | `[]` |
 | NURMI_NL_VehiclesIndependent | Hashmap containing all spawnable vehicle and their amount for Independent | `[]` |
