@@ -1,19 +1,18 @@
 # Modules
 - **Main Module** (NL_ModuleMain)
 > Main module that initialize the mods main functions for the designated object(s)<br/>
-> Must be synchronized to the main module<br/>
 > <br/>
 ![](https://i.gyazo.com/7aa784b95bd744fb7671474908f9fdae.png)
 - **Add Vehicle** (NL_ModuleVehicle)
 > Add ability to spawn additional vehicles<br/>
 > Must be synchronized to the main module<br/>
 > <br/>
-![](https://i.gyazo.com/54b62b25afaf1e04f08aee138720a182.png)
+![](https://i.gyazo.com/8a5e5bbc64d6aeef06174e6592bd77d3.png)
 - **Add Loadout** (NL_ModuleLoadout)
 > Add ability to change player loadout<br/>
 > Must be synchronized to the main module<br/>
 > <br/>
-![](https://i.gyazo.com/16b2347e2b450eaa973c24cef41c0038.png)
+![](https://i.gyazo.com/7287101dfa1400f3bf2c73fd635b8b77.png)
 - **Add Supplie** (NL_ModuleSupplie)
 > Add ability to spawn additional supplie box's<br/>
 > Must be synchronized to the main module<br/>
