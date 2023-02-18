@@ -7,21 +7,21 @@
 > Add ability to spawn additional vehicles<br/>
 > Must be synchronized to the main module<br/>
 > <br/>
-![](https://i.gyazo.com/8a5e5bbc64d6aeef06174e6592bd77d3.png)
+![](https://i.gyazo.com/514f0634f5ddbcf05d8d84e65bd82d5e.png)
 - **Add Loadout** (NL_ModuleLoadout)
 > Add ability to change player loadout<br/>
 > Must be synchronized to the main module<br/>
 > <br/>
-![](https://i.gyazo.com/7287101dfa1400f3bf2c73fd635b8b77.png)
+![](https://i.gyazo.com/2cfc085390b03df91bfd724c679d35f9.png)
 - **Add Supplie** (NL_ModuleSupplie)
 > Add ability to spawn additional supplie box's<br/>
 > Must be synchronized to the main module<br/>
 > <br/>
-![](https://i.gyazo.com/82806d4d1bd7d8da28f2c0ee716acb7a.png)
+![](https://i.gyazo.com/8ae8a6a16dc041d6688af2aa52f87242.png)
 - **Add Rearm** (NL_ModuleRearm)
 > Add ability to rearm vehicles for side<br/>
 > Unlike other modules in the mod, dont synchronize this to the main module<br/>
 > <br/>
-![](https://i.gyazo.com/d88234080f6986bb6b8d1423828208e8.png)<br/>
+![](https://i.gyazo.com/6ffbced790a77350dbbf54f33b5864ef.png)<br/>
 # Example setup of the modules
 ![](https://i.gyazo.com/6c35eb4399b53de17056dafe96f480f9.png)
