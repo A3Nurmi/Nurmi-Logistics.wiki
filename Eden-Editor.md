@@ -26,10 +26,11 @@
 # Module Variables
 | Variable Name | Description | Default |
 | --- | --- | --- |
-| ClassName | Classname of the vehicle, without quotation marks | `nil` |
-| Custom Name| Custom name for the vehicle, without quotation marks (OPTIONAL) | `nil` |
+| ClassName | Classname of the vehicle, without quotation marks | ` ` |
+| Custom Name| Custom name for the vehicle, without quotation marks (OPTIONAL) | ` ` |
 | Amount | Amount of vehicles that can be spawned (-1 for infinite) | `-1` |
-| Custom Position| Array containing custom position(s), to spawn the vehicle. Array can contain any combination of the following: objects, position2D, PositionAGL, marker (OPTIONAL) | `[]` |
-| Custom Code| Custom code to be executed when action is used. Params passed to code are [_object, _vehicle], where _object references to the object action is attaced to. Code will be executed on the server. Exept in the Add Loadout module, were it will be executed locally (OPTIONAL) | `nil` |
+| Custom Position| Array containing custom position(s), to spawn the vehicle. **Array can contain any combination of the following: objects, position2D, PositionAGL, marker** (OPTIONAL) | `[]` |
+| Custom Code| Custom code to be executed when action is used. Params passed to code are [_object, _vehicle], where _object references to the object action is attaced to. **Code will be executed on the server. Except in the Add Loadout module, were it will be executed locally** (OPTIONAL) | `nil` |
+| Create Marker | Create "vehicle depot" marker(s) for the specified side | `true` |
 # Example setup of the modules
 ![](https://i.gyazo.com/6c35eb4399b53de17056dafe96f480f9.png)
