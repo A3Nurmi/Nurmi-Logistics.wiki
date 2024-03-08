@@ -1,3 +1,5 @@
+Each vehicle in a scenario will have following attributes.
+
 # Object Attributes
 ![](https://i.gyazo.com/99a00fb085b77cc2e4fe2e9b269cd46c.png)
 <br/>
