@@ -35,8 +35,8 @@
 | Create Marker | Create "vehicle depot" marker(s) for the specified side | `true` |
 # Example setup of the modules
 ![](https://i.gyazo.com/6c35eb4399b53de17056dafe96f480f9.png)
-
-
+<br/>
+<br/>
 # Object Attributes
 ![](https://i.gyazo.com/99a00fb085b77cc2e4fe2e9b269cd46c.png)
 <br/>
