@@ -30,7 +30,8 @@
 | Custom Name| Custom name for the vehicle, without quotation marks (OPTIONAL) | ` ` |
 | Amount of Vehicles | Amount of vehicles that can be spawned (-1 for infinite) | `-1` |
 | Amount of Rearms | Amount of rearms for each spawned vehicle (-1 for infinite) | `-1` |
-| Custom Position| Array containing custom position(s), to spawn the vehicle. **Array can contain any combination of the following: objects, position2D, PositionAGL, marker** (OPTIONAL) | `[]` |
+| Custom Position| Array containing custom position(s), to spawn the vehicle. **Array can contain any combination of the following: 
+- objects, - position2D, - PositionAGL, - marker** (OPTIONAL) | `[]` |
 | Custom Code| Custom code to be executed when action is used. Params passed to code are [_object, _vehicle], where _object references to the object action is attaced to. **Code will be executed on the server. Except in the Add Loadout module, were it will be executed locally** (OPTIONAL) | `nil` |
 | Create Marker | Create "vehicle depot" marker(s) for the specified side | `true` |
 # Example setup of the modules
