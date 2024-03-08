@@ -1,13 +1,3 @@
-# Object Attributes
-![](https://i.gyazo.com/99a00fb085b77cc2e4fe2e9b269cd46c.png)
-<br/>
-| Variable Name | Description | Default |
-| --- | --- | --- |
-| Amount of Rearms | Amount of rearms for this vehicle (-1 for infinite) | -1 |
-| Skip Object | If set true will skip the object when getting it's ammo and adding it to the public variable. Should be set to true if object is an decoration and not used by player(s) in the mission. | false |
-
-<br/>
-<br/>
 # Modules
 - **Main Module** (NL_ModuleMain)
 > Main module that initialize the mods main functions for the designated object(s)<br/>
@@ -45,3 +35,12 @@
 | Create Marker | Create "vehicle depot" marker(s) for the specified side | `true` |
 # Example setup of the modules
 ![](https://i.gyazo.com/6c35eb4399b53de17056dafe96f480f9.png)
+
+
+# Object Attributes
+![](https://i.gyazo.com/99a00fb085b77cc2e4fe2e9b269cd46c.png)
+<br/>
+| Variable Name | Description | Default |
+| --- | --- | --- |
+| Amount of Rearms | Amount of rearms for this vehicle (-1 for infinite) | -1 |
+| Skip Object | If set true will skip the object when getting it's ammo and adding it to the public variable. Should be set to true if object is an decoration and not used by player(s) in the mission. | false |
