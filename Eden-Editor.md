@@ -7,7 +7,7 @@
 > Add ability to spawn additional vehicles<br/>
 > Must be synchronized to the main module<br/>
 > <br/>
-![](https://i.gyazo.com/514f0634f5ddbcf05d8d84e65bd82d5e.png)
+![](https://i.gyazo.com/0d870f1c95c57ecec73524ebe415d232.png)
 - **Add Loadout** (NL_ModuleLoadout)
 > Add ability to change player loadout<br/>
 > Must be synchronized to the main module<br/>
