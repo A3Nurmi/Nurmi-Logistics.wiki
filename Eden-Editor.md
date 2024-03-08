@@ -3,7 +3,7 @@
 <br/>
 | Variable Name | Description | Default |
 | --- | --- | --- |
-| Amount of Rearms | Amount of rearms for each spawned vehicle (-1 for infinite) | -1 |
+| Amount of Rearms | Amount of rearms for this vehicle (-1 for infinite) | -1 |
 | Skip Object | If set true will skip the object when getting it's ammo and adding it to the public variable. Should be set to true if object is an decoration and not used by player(s) in the mission. | false |
 <br/>
 <br/>
