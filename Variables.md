@@ -5,6 +5,9 @@
 | NURMI_NL_DeleteWhenEmpty | Should the action be hidden from interaction menu, when all vehicles have been spawned | `false` |
 | NURMI_NL_UseGlobalAmount | Will the amount of vehicles be same for all objects in side, or are they specific for object | `true` |
 | NURMI_NL_ActionCondition | Choose how can access the interactions (Everyone / Group Leaders / Synchronized Players) | `0` (Everyone) |
+| NURMI_NL_BriefingNotes_OPFOR | Will the briefing notes be shown to OPFOR side | true |
+| NURMI_NL_BriefingNotes_BLUFOR | Will the briefing notes be shown to BLUFOR side | true |
+| NURMI_NL_BriefingNotes_INDEPENDENT | Will the briefing notes be shown to INDEPENDENT side | true |
 | NURMI_NL_SearchTime | How frequently should the function search for nearby vehicles around the object(s) | `10` |
 | NURMI_NL_SearchRadius | What's the maximum distance where vehicle can be from the object | `50` |
 | NURMI_NL_RearmTime | Time that rearming takes | `10` |
