@@ -32,6 +32,8 @@
 > Unlike other modules in the mod, dont synchronize this to the main module<br/>
 > <br/>
 ![](https://i.gyazo.com/6ffbced790a77350dbbf54f33b5864ef.png)<br/>
+<br/>
+
 # Module Variables
 | Variable Name | Description | Default |
 | --- | --- | --- |
