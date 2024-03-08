@@ -43,5 +43,6 @@
 | Custom Code| Custom code to be executed when action is used. Params passed to code are [_object, _vehicle], where _object references to the object action is attaced to. **Code will be executed on the server. Except in the Add Loadout module, were it will be executed locally** (OPTIONAL) | `nil` |
 | Create Marker | Create "vehicle depot" marker(s) for the specified side | `true` |
 <br/>
+
 # Example setup of the modules
 ![](https://i.gyazo.com/6c35eb4399b53de17056dafe96f480f9.png)
